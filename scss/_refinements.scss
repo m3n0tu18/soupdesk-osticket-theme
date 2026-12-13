@@ -8,6 +8,8 @@
     #nav > li > ul { visibility: visible; opacity: 1; transition: none; }
     #overlay { z-index: 2900; }
     .dialog, #popup, #alert { z-index: 3000; }
+    // Lookup menus are appended to body at z-index 1000, under these dialogs.
+    .typeahead.dropdown-menu { z-index: 3050; }
     #loading, #upgrading { z-index: 3100; }
     .dialog {
         max-height: calc(100dvh - 64px);

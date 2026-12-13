@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.0-beta.10
+
+- When you search for someone inside a popup, the list of matches now appears in front of it. That covers adding a collaborator, and looking up or creating a user on a ticket. You can click a name, rather than having to press Return because the list was hidden.
+
 ## 1.1.0-beta.9
 
 - Give every instance setting a stable field ID so osTicket can match checkbox submissions across the repeated form construction used during first-time instance creation.

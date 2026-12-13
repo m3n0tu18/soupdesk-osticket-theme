@@ -1479,6 +1479,9 @@ html.sd-theme.sd-staff #overlay {
 html.sd-theme.sd-staff .dialog, html.sd-theme.sd-staff #popup, html.sd-theme.sd-staff #alert {
   z-index: 3000;
 }
+html.sd-theme.sd-staff .typeahead.dropdown-menu {
+  z-index: 3050;
+}
 html.sd-theme.sd-staff #loading, html.sd-theme.sd-staff #upgrading {
   z-index: 3100;
 }

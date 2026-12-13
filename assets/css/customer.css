@@ -1099,6 +1099,9 @@ html.sd-theme.sd-customer #overlay {
 html.sd-theme.sd-customer .dialog, html.sd-theme.sd-customer #popup, html.sd-theme.sd-customer #alert {
   z-index: 3000;
 }
+html.sd-theme.sd-customer .typeahead.dropdown-menu {
+  z-index: 3050;
+}
 html.sd-theme.sd-customer #loading, html.sd-theme.sd-customer #upgrading {
   z-index: 3100;
 }

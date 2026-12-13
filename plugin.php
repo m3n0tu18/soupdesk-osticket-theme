@@ -4,7 +4,7 @@
 /** Plugin discovery metadata for osTicket 1.18.x. */
 return array(
     'id' => 'soupdigital:responsive-theme',
-    'version' => '1.1.0-beta.9',
+    'version' => '1.1.0-beta.10',
     'name' => 'SoupDesk',
     'author' => 'Soup Digital',
     'description' => 'Flat, responsive customer and staff theme with configurable colours and branding.',

@@ -97,7 +97,7 @@ class SoupDigitalThemeRenderer
             $extra .= '<meta name="viewport" content="width=device-width, initial-scale=1">' . "\n";
         }
         // Inline local assets work even when the webserver denies /include/ URLs.
-        $extra .= '<style id="sd-theme-styles" data-version="1.1.0-beta.9" media="screen">' . "\n"
+        $extra .= '<style id="sd-theme-styles" data-version="1.1.0-beta.10" media="screen">' . "\n"
             . str_ireplace('</style', '< /style', $css) . "\n</style>\n";
         $headEnd = stripos($html, '</head>');
         $html = substr_replace($html, $extra, $headEnd, 0);

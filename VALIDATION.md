@@ -1,3 +1,7 @@
+## 1.1.0-beta.10
+
+Confirmed on an installed helpdesk: searching for a user while adding a collaborator, and looking up or creating a user on a ticket, shows the match list in front of the popup.
+
 ## 1.1.0-beta.9
 
 84 palette/settings checks (including stable, unique IDs across repeated option construction), 35 renderer checks and 12 save-lifecycle checks passed. Source review confirms CheckboxWidget submits IDs and addInstance rebuilds configuration forms. Actual first-time creation still needs confirmation on an installed helpdesk.

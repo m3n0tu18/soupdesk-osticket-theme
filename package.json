@@ -1,6 +1,6 @@
 {
   "name": "soupdesk-osticket-theme",
-  "version": "1.1.0-beta.9",
+  "version": "1.1.0-beta.10",
   "private": true,
   "description": "Responsive osTicket 1.18.x presentation plugin",
   "scripts": {

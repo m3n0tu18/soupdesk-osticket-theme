@@ -2,7 +2,7 @@
 
 A free, flat, responsive theme plugin for the customer portal, agent workspace and admin panel. Built by Soup Digital, with editable instance colours and an optional text wordmark. No core template edits, external fonts or server-side build tools required.
 
-**Release: 1.1.0-beta.9. Developed and locally tested against osTicket 1.18.4.** Other osTicket versions are unverified. This is an independent community project, not an official osTicket product.
+**Release: 1.1.0-beta.10. Developed and locally tested against osTicket 1.18.4.** Other osTicket versions are unverified. This is an independent community project, not an official osTicket product.
 
 ## Free, open source and community driven
 
@@ -139,7 +139,7 @@ Disable the instance/plugin or untick either panel switch, then refresh. Emergen
 
 Extract this package and upload the **contents** of `soupdesk-osticket-theme/` as the repository root. A suggested repository name is `soupdesk-osticket-theme`. Include dotfiles such as `.github/` and `.gitignore`. Do not commit a helpdesk installation, configuration credentials or customer screenshots. The package contains only plugin source, sample fixtures and project documentation.
 
-Create a GitHub release tagged `v1.1.0-beta.9` and attach this installable ZIP. Users should install the ZIP's `soupdesk-osticket-theme/` folder; a GitHub auto-generated source archive may have a different outer directory name. `CHANGELOG.md` supplies the release notes.
+Create a GitHub release tagged `v1.1.0-beta.10` and attach this installable ZIP. Users should install the ZIP's `soupdesk-osticket-theme/` folder; a GitHub auto-generated source archive may have a different outer directory name. `CHANGELOG.md` supplies the release notes.
 
 ## Help develop the theme
 
